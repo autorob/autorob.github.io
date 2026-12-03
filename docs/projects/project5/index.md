@@ -132,8 +132,7 @@ The starters contain **no middleware and no nodes**. The natural route is to cop
 or 4 runtime into your chosen starter directory, keep its gateway, middleware, `param_server` and
 URDF reader, and add the collision checker and the planners. Extend the `Makefile` so `make build` compiles
 everything and `make run` starts what "Submission, building, and running" lists. See
-`starter/README.md` in the student kit.
-<!-- TODO: link the student kit's Drive folder here, as Project 4's page does. -->
+[`starter/README.md`](https://drive.google.com/drive/folders/1sPh0fEecW8V6YGGfarXse2rfLPf3NdSP?usp=drive_link).
 
 ### The student kit
 
