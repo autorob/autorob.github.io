@@ -86,7 +86,10 @@ nav:
           - Overview: projects/project4/index.md
           - IK API: projects/project4/IK_API.md
           - Robot Description: projects/project4/ROBOT_DESCRIPTION.md
-      - "Project 5: Motion Planning": projects/project5/index.md
+      - "Project 5: Motion Planning (Extra Credit)":
+          - Overview: projects/project5/index.md
+          - Motion API: projects/project5/MOTION_API.md
+          - Robot Description: projects/project5/ROBOT_DESCRIPTION.md
       - "Project 6: Best Use of Robotics": projects/project6/index.md
   - Lectures & Slides: lectures/index.md
   - Git Tutorial: git-tutorial.md
